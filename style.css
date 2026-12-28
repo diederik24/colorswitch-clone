@@ -1,0 +1,131 @@
+:root {
+  --bg: #242424;
+  --ink: #f4f4f4;
+  --muted: #bdbdbd;
+  --yellow: #f6df0e;
+  --cyan: #35e2f2;
+  --pink: #ff0080;
+  --panel: rgba(36, 36, 36, 0.96);
+  --font: "Trebuchet MS", "Segoe UI", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  height: 100%;
+  overflow-x: clip;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font);
+}
+
+#game {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+#view {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+#score {
+  position: absolute;
+  top: 18px;
+  left: 22px;
+  width: auto;
+  text-align: left;
+  font-size: 42px;
+  line-height: 1;
+  color: var(--ink);
+  pointer-events: none;
+  z-index: 2;
+}
+
+#hint {
+  position: absolute;
+  left: 0;
+  bottom: 28px;
+  width: 100%;
+  text-align: center;
+  color: var(--muted);
+  font-size: 16px;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.panel {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  background: var(--panel);
+  z-index: 3;
+  text-align: center;
+  padding: 24px;
+}
+
+.panel.hidden,
+#hint.hidden,
+#score.hidden {
+  display: none;
+}
+
+h1 {
+  font-size: 52px;
+  letter-spacing: -0.03em;
+  color: var(--yellow);
+}
+
+h2 {
+  font-size: 40px;
+  color: var(--pink);
+}
+
+.panel p {
+  max-width: 28ch;
+  color: var(--ink);
+  font-size: 18px;
+  line-height: 1.4;
+}
+
+.panel strong {
+  color: var(--yellow);
+}
+
+button {
+  margin-top: 8px;
+  border: 0;
+  background: var(--cyan);
+  color: #242424;
+  font-family: var(--font);
+  font-size: 18px;
+  padding: 12px 22px;
+  cursor: pointer;
+}
+
+button:focus-visible {
+  outline: 3px solid var(--yellow);
+  outline-offset: 3px;
+}
+
+@media (max-width: 640px) {
+  #score {
+    font-size: 36px;
+    top: 14px;
+  }
+
+  h1 {
+    font-size: 40px;
+  }
+}

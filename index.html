@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Color Switch</title>
+  <link rel="stylesheet" href="style.css?v=24" />
+</head>
+<body>
+  <div id="game">
+    <canvas id="view"></canvas>
+
+    <div id="score">0</div>
+    <p id="hint">tik om te springen</p>
+
+    <section id="start" class="panel">
+      <h1>Color Switch</h1>
+      <p>Spring omhoog. Raak alleen het vlak met jouw kleur.</p>
+      <button id="startBtn" type="button">Tik om te beginnen</button>
+    </section>
+
+    <section id="over" class="panel hidden">
+      <h2>Game over</h2>
+      <p>Score <strong id="finalScore">0</strong></p>
+      <p>Beste <strong id="bestScore">0</strong></p>
+      <button id="retryBtn" type="button">Opnieuw</button>
+    </section>
+  </div>
+
+  <script type="module" src="game.js?v=26"></script>
+</body>
+</html>
